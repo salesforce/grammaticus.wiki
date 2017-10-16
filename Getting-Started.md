@@ -51,7 +51,7 @@ Compiled class files are in target/.
 
 ## Configure Grammaticus
 
-Grammaticus use locale configure file to configure some default values. The configure file is located at, src/main//java/com/force/i18n/grammaticus.properties. Following is an example of grammaticus.properties. 
+Grammaticus use locale configure file to configure some default values. The configure file is located at, [src/main/java/com/force/i18n/grammaticus.properties](https://github.com/salesforce/grammaticus/blob/master/src/main/java/com/force/i18n/grammaticus.properties). Following is an example of grammaticus.properties. 
 
 | Property      | Description   | Default value | 
 | ------------- | ------------- | --------------
