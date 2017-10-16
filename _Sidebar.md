@@ -15,4 +15,6 @@
 
 [Cache loading](https://github.com/salesforce/grammaticus/wiki/Cache-loading)
 
+[Cascade Loading](https://github.com/salesforce/grammaticus/wiki/Cascade-Loading)
+
 # File Types
