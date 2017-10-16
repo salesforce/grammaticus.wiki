@@ -9,5 +9,6 @@
 
 [Message Files](https://github.com/salesforce/grammaticus/wiki/Message-files)
 
+[Define Entities](https://github.com/salesforce/grammaticus/wiki/Entity-Definition)
 
 # File Types
