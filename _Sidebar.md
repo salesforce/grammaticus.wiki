@@ -13,4 +13,6 @@
 
 [Retrieve Messages](https://github.com/salesforce/grammaticus/wiki/Retrieve-messages)
 
+[Cache loading](https://github.com/salesforce/grammaticus/wiki/Cache-loading)
+
 # File Types
