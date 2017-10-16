@@ -1,5 +1,5 @@
 
-# Grammaticus is a grammar engine that allows users to rename nouns while keeping content grammatically correct.
+> Grammaticus is a grammar engine that allows users to rename nouns while keeping content grammatically correct.
 
 ## Why did we build Grammaticus?
 
