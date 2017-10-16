@@ -27,6 +27,10 @@ Source code is available for download at, [https://github.com/salesforce/grammat
 
 > Note: Completing the build process requires running maven. Make sure that you have maven installed.
 
+### Dependencies
+
+Grammaticus has dependency on com.google.guava(v18.0). Please make sure you have access to public maven repository before building the source code.
+
 ### Compile the source code only.
 
     $ maven compile
@@ -49,39 +53,14 @@ Compiled class files are in target/.
 
 Grammaticus use locale configure file to configure some default values. The configure file is located at, src/main//java/com/force/i18n/grammaticus.properties. Following is an example of grammaticus.properties. 
 
-    ##
-    # Properties for the Grammaticus library
-    # Stored in a resource bundle as it's the lowest common denominator of configuration in javaland
-    #
-
-    # If you want to override the language provider on startup, replace this with a class that
-    # can be instantiates as a subclass of LanguageProvider
-    #LanguageProvider=
-
-    # The file that is the "root" label file that contains the reference to all of the other files to import
-    rootLabelFile=labels.xml
-
-    # The file that contains the nouns/adjectives for a given language
-    rootDictionaryFile=names.xml
-
-    # Canonical names of files that have dictionary entries instead of labels
-    dictionaryFileNames=names.xml,adjectives.xml
-
-    # Missing label prefix appended when a referenced label is missing
-    missingLabelPrefix=__MISSING LABEL__\u0020
-
-    # Whether duplicated labels (same section/key in the label files) should be logged
-    logDuplicateLabels=false
-
-    # Whether to cache label sets in memory; you really want this to be true.
-    cacheLabelSets=true
-
-    # Where to store the cache.
-    cacheDir=target/ncache
-    #
-    # Contains a comma separated set of section names that are OK to not be translated.
-    nonTranslatedSections=UiSkin,LanguageName
-
-    # Should we fail on a language we don't understand, or should we roll with it?
-    failOnMissingDeclension=true
-
+| Property      | Description   | Default value | 
+| ------------- | ------------- | --------------
+| rootLabelFile  | The entry of all the message files. If you are build a big project, it's better to separate messages into several files and import them into label.xml.  | label.xml |
+| rootDictionaryFile | The entry of all the entities(nouns) and adjectives | names.xml |
+| dictionaryFileNames | Canonical names of files that have dictionary entries instead of labels | names.xml,adjectives.xml |
+| missingLabelPrefix | Missing label prefix appended when a referenced label is missing | __MISSING LABEL__\u0020 |
+| logDuplicateLabels | Whether duplicated labels (same section/key in the label files) should be logged | false |
+| cacheLabelSets | Whether to cache label sets in memory | true |
+| cacheDir | Where to store the cache. | target/ncache |
+| nonTranslatedSections | Contains a comma separated set of section names that are OK to not be translated. | UiSkin,LanguageName |
+| failOnMissingDeclension | Should we fail on a language we don't understand, or should we roll with it? | true |
