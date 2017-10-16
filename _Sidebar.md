@@ -7,6 +7,7 @@
 
 # User Guide
 
+[Message Files](https://github.com/salesforce/grammaticus/wiki/Message-files)
 
 
 # File Types
