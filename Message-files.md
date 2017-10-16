@@ -32,6 +32,16 @@ The imported message files should contain the real message definitions. The DTD 
       dnt           %BOOLEAN;   #IMPLIED
       >
 
+    <!ELEMENT param (#PCDATA | entity | Entity | modifier)*>
+    <!ATTLIST param
+      name          NMTOKEN     #REQUIRED
+      %alias;                   #IMPLIED
+      %entityRef;               #IMPLIED
+      %case;                    #IMPLIED
+      all_languages %BOOLEAN;   #IMPLIED
+      dnt           %BOOLEAN;   #IMPLIED
+      >
+
 | Markup | Description |
 |------| ------|
 | section | a group name for set of messages. |
