@@ -32,6 +32,8 @@ Message is defined as,
           <param name="activity">Create <A/> <activity/></param>
     </iniFile>
 
+Example code to retrieve the message.
+
 	/**
 	 * Test case to load English message with entities.
 	 * 
