@@ -11,4 +11,6 @@
 
 [Define Entities](https://github.com/salesforce/grammaticus/wiki/Entity-Definition)
 
+[Retrieve Messages](https://github.com/salesforce/grammaticus/wiki/Retrieve-messages)
+
 # File Types
