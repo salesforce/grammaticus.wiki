@@ -30,6 +30,8 @@ Message is defined as,
     <iniFile>
        <section name="Global">
           <param name="activity">Create <A/> <activity/></param>
+          <param name="contact">Create <A/> <contact/></param>
+       </section>
     </iniFile>
 
 Example code to retrieve the message.
