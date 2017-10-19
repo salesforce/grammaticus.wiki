@@ -22,4 +22,4 @@ If you have a big volume of message XML files, you can use the cached loading to
     GrammaticalLabelSetDescriptor gls = new LabelSetDescriptorImpl(dir, ENGLISH_US, SET_NAME, MESSAGES, NAMES);
     GrammaticalLabelSetLoader loader = GrammaticalLocalizerFactory.getLoader(gls, null);
 
-The last parameter for cascade loading when you have more then one set of message files in different locations. It's null in the example code above since we only have one set. 
+The last parameter for cascade loading when you have more than one set of message files in different locations. It's null in the example code above since we only have one set. 
