@@ -33,13 +33,13 @@ Grammaticus has dependency on com.google.guava(v18.0). Please make sure you have
 
 ### Compile the source code only.
 
-    $ maven compile
+    $ mvn compile
 
 Compiled class files are in target/.
 
 ### Build the jar.
 
-    $ maven package
+    $ mvn package
     $ ls target/*.jar
       target/grammaticus-1.0.1-SNAPSHOT-sources.jar
       target/grammaticus-1.0.1-SNAPSHOT.jar
@@ -47,7 +47,7 @@ Compiled class files are in target/.
 
 ### Build the jar and install to locale m2 repository.
 
-    maven install -C
+    $ mvn install -C
 
 ## Configure Grammaticus
 
