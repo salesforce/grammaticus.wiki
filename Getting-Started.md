@@ -29,7 +29,7 @@ Source code is available for download at, [https://github.com/salesforce/grammat
 
 ### Dependencies
 
-Grammaticus has dependency on com.google.guava(v18.0). Please make sure you have access to public maven repository before building the source code.
+Grammaticus has dependency on com.google.guava(v26.0-jre) and icu4j 64 or higher. Please make sure you have access to public maven repository before building the source code.  If you use a later version of icu4j, you may have issues with the PluralRules test as the CLDR rules for pluralization are in that library.  
 
 ### Compile the source code only.
 
